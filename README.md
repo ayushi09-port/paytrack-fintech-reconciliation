@@ -6,12 +6,6 @@ PayTrack is a lightweight, offline-first payment reconciliation and management s
 
 ---
 
-🌐 Live Demo
-
-👉 Launch PayTrack Live App on Streamlit
-(Note: Because this app runs on Streamlit Community Cloud's free tier, it may go to sleep after periods of inactivity. If prompted, click "Yes, get this app back up!" and wait ~30 seconds for it to wake up.)
-
----
 
 ## 🚀 Features
 
