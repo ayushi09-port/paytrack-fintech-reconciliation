@@ -34,7 +34,7 @@ paytrack/
 ├── requirements.txt # Python package dependencies
 └── README.md        # Project setup and running instructions
 
----
+```
 
 📸 Application Preview
 
