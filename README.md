@@ -33,13 +33,3 @@ paytrack/
 ├── database.py      # SQLite database initialization, schema, and CRUD functions
 ├── requirements.txt # Python package dependencies
 └── README.md        # Project setup and running instructions
-
-```
-
-📸 Application Preview
-
-(Upload 2–3 screenshots from your report into a screenshots/ folder in your repo and update the filenames below)
-• Reconciliation Dashboard: screenshots/dashboard.png
-• Audit Ledger & Search: screenshots/audit_ledger.png
-• Duplicate Entry Prevention: screenshots/duplicate_check.png
-• Interactive Analytics: screenshots/analytics.png
